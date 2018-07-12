@@ -21,10 +21,14 @@ Front end development How-To
 
 Assuming you are familiar with React and GraphQL:
 
-    Create an initial Layout Component
-    Create a base Route-View Component in /Components/Route that serves up the Layout Component (without prop/data integration)
-    Add the react-route to src/App.js serving the Route-View Components
-    Get the Layout Component with hard-coded props to a satifactory state
-    In /src/api/db.js create a graphql query that mocks inhereted data props in the Layout Component
-    In /src/Components/Data create the gql query string to import the mock-graphql data
-    Adjust the Route-view Component in /Components/Route to integrate the graphql query
+1) Create an initial Layout Component
+2) Create a base Route-View Component in /Components/Route that serves up the Layout Component (without prop/data integration)
+3) Add the react-route to src/App.js serving the Route-View Components 
+4) Get the Layout Component with hard-coded props to a satifactory state
+5) In /src/api/db.js create a graphql query that mocks inhereted data props in the Layout Component
+6) In /src/Components/Data create the gql query string to import the mock-graphql data
+7) Adjust the Route-view Component in /Components/Route to integrate the graphql query
+
+
+helpful links: 
+https://github.com/apollographql/apollo-client/blob/master/docs/source/basics/mutations.md
