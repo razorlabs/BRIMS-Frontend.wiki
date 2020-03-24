@@ -1,1 +1,1 @@
-Welcome to the Seatbelt-Frontend wiki!
+Welcome to the BRIMS-Frontend wiki!
